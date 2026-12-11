@@ -79,5 +79,5 @@ Custom thresholds via `config_from_dict({"max_age_seconds": 300,
 
 ```sh
 python3 -m unittest discover -s tests
-# 31 tests, all passing
+# 33 tests, all passing
 ```
