@@ -1,0 +1,5 @@
+# Example configuration for quota-panel-staleness-detector.
+# max_age_seconds: panel older than this is stale.
+# tolerance_tokens: allowed absolute difference per counter.
+max_age_seconds: 7200  # 2 hours (default)
+tolerance_tokens: 0     # exact match (default)
